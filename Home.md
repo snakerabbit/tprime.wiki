@@ -1,3 +1,5 @@
+# TPrime
+
 ## Background
 TPrime is a basic educational simulation game that allows users to interact with moving and static objects in varying degrees of gravitational pull and time dilation to demonstrate the theory of relativity.
 
