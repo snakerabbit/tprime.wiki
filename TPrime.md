@@ -1,5 +1,3 @@
-# TPrime 
-
 ## Background
 
 ## Functionality & MVP
