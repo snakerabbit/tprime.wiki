@@ -33,17 +33,15 @@ This project will be implemented with the following technologies:
 * Webpack to bundle and serve up the various scripts.
 
 
-In addition to the webpack entry file, there will be four scripts involved in this project:
+In addition to the webpack entry file, there will be five scripts involved in this project:
 
-* `game.js`: this script will handle the logic for creating and updating the necessary DOM elements.
+* `tprime.js`: this script will handle the logic for creating and updating the necessary DOM elements.
 
-* `objects.js`: this script will house the logic for all manipulable objects.
+* `world1.js`: this script will handle the physics logic and object creation for the first world, which has standard gravitational force.
 
-* `world1.js`: this script will handle the physics logic for the first world, which has standard gravitational force.
+* `world2.js`: this script will handle the physics logic and object creation for the second world, which will have low/null gravity.
 
-* `world2.js`: this script will handle the physics logic for the second world, which will have low/null gravity.
-
-* `world3.js`: this script will handle the physics logic for the third world, which will have high gravity.
+* `world3.js`: this script will handle the physics logic and object creation for the third world, which will have high gravity.
 
 
 ## Implementation Timeline
